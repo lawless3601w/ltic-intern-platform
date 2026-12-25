@@ -1,0 +1,22 @@
+# Python virtual environments & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Local SQLite database (regenerated via python seed.py)
+ltic.db
+*.db-journal
+*.sqlite3
+
+# Secrets & environment
+.env
+.env.*
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
